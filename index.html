@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Little English World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-decor decor-1"></div>
+  <div class="page-decor decor-2"></div>
+  <div class="page-decor decor-3"></div>
+
+  <main class="app-shell">
+    <section class="hero">
+      <div class="hero-badge">Miss Iara & Muffin</div>
+
+      <h1>Our Little English World</h1>
+      <p class="subtitle">
+        Little hands, big discoveries ✨
+      </p>
+
+      <div class="hero-illustrations">
+       <div class="hero-image">
+  <img src="images/hero.jpg" alt="Children playing">
+      </div>
+
+      <p class="intro">
+        Tap a card and play, sing, listen and explore together.
+      </p>
+    </section>
+
+    <section class="cards-grid">
+      <button class="story-card card-green" onclick="openActivity('colours')">
+        <div class="card-illustration">
+  <img src="images/animals.jpg" alt="Colours and animals">
+</div>
+        <h2>Colours & Animals</h2>
+        <p>Listen and find</p>
+      </button>
+
+      <button class="story-card card-yellow" onclick="openActivity('ducks')">
+        <div class="icon">🐥</div>
+        <h2>Five Little Ducks</h2>
+        <p>Count with Muffin</p>
+      </button>
+
+     <button class="story-card card-lilac" onclick="openActivity('face')">
+  <div class="card-illustration">
+    <img src="images/funny-face.jpg" alt="Funny face monster">
+  </div>
+  <h2>Build a Funny Face</h2>
+  <p>Make a monster</p>
+</button>
+
+    <button class="story-card card-blue" onclick="openActivity('bag')">
+  <div class="card-illustration">
+    <img src="images/mystery-bag.jpg" alt="Muffin's mystery bag">
+  </div>
+  <h2>Muffin's Mystery Bag</h2>
+  <p>Play and remember</p>
+</button>
+
+    <button class="story-card card-pink" onclick="openActivity('songs')">
+  <div class="card-illustration">
+    <img src="images/sing-along.jpg" alt="Sing along">
+  </div>
+  <h2>Sing Along</h2>
+  <p>Our favourite songs</p>
+</button>
+
+    <button class="story-card card-peach" onclick="openActivity('story')">
+  <div class="card-illustration">
+    <img src="images/story-time.jpg" alt="Story Time">
+  </div>
+  <h2>Story Time</h2>
+  <p>Our favourite stories</p>
+</button>
+</section>
+    <section id="activity-view" class="activity-panel hidden">
+      <div class="activity-top">
+        <h3 id="activity-title">Activity</h3>
+        <button class="back-btn" onclick="goHome()">← Back</button>
+      </div>
+      <div id="activity-content" class="activity-content"></div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with love ♡</p>
+      <p>Miss Iara & Muffin</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
